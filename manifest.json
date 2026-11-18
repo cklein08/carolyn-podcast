@@ -519,6 +519,19 @@
       "episode_number": 40,
       "date": "2026-11-17",
       "voice": "en-GB-SoniaNeural"
+    },
+    {
+      "title": "Morning Brief \u2014 Wednesday, November 18",
+      "description": "Morning briefing for Wednesday, November 18. Generated from NotePlan morning brief (/opt/data/noteplan/Work/November/November 18/Morning Brief.md).",
+      "audio_file": "/opt/data/.hermes/scripts/podcast/repo/audio/2026-11-18-episode-41.mp3",
+      "audio_url": "https://cklein08.github.io/carolyn-podcast/audio/2026-11-18-episode-41.mp3",
+      "duration": 637.587891,
+      "size": 4257701,
+      "guid": "6c9560308eb3",
+      "pub_date": "Wed, 18 Nov 2026 15:30:48 +0000",
+      "episode_number": 41,
+      "date": "2026-11-18",
+      "voice": "en-GB-SoniaNeural"
     }
   ]
 }
