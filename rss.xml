@@ -300,6 +300,15 @@
       <itunes:summary>Morning briefing for Sunday, November 15. Generated from NotePlan morning brief (/opt/data/noteplan/Work/November/November 15/Morning Brief.txt).</itunes:summary>
     </item>
     <item>
+      <title>Morning Brief — Monday, November 30</title>
+      <description>Morning briefing for Monday, November 30. Generated from NotePlan morning brief (/opt/data/noteplan/Work/November/November 30/Morning Brief.md).</description>
+      <enclosure url="https://cklein08.github.io/carolyn-podcast/audio/2026-11-30-episode-49.mp3" length="2511657" type="audio/mpeg"/>
+      <guid isPermaLink="false">25058a39e771</guid>
+      <pubDate>Mon, 30 Nov 2026 15:30:08 +0000</pubDate>
+      <itunes:duration>374</itunes:duration>
+      <itunes:summary>Morning briefing for Monday, November 30. Generated from NotePlan morning brief (/opt/data/noteplan/Work/November/November 30/Morning Brief.md).</itunes:summary>
+    </item>
+    <item>
       <title>Morning Brief — Monday, October 26</title>
       <description>Morning briefing for Monday, October 26. Generated from NotePlan morning brief (/opt/data/noteplan/Work/October/October 26/Morning Brief.txt).</description>
       <enclosure url="https://cklein08.github.io/carolyn-podcast/audio/2026-10-26-episode-25.mp3" length="2779493" type="audio/mpeg"/>
