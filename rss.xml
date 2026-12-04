@@ -479,5 +479,14 @@
       <itunes:duration>567</itunes:duration>
       <itunes:summary>Morning briefing for Friday, November 6. Generated from NotePlan morning brief (/opt/data/noteplan/Work/November/November 6/Morning Brief.md).</itunes:summary>
     </item>
+    <item>
+      <title>Morning Brief — Friday, December 4</title>
+      <description>Morning briefing for Friday, December 4. Generated from NotePlan morning brief (/opt/data/noteplan/Work/December/December 4/Morning Brief.txt).</description>
+      <enclosure url="https://cklein08.github.io/carolyn-podcast/audio/2026-12-04-episode-52.mp3" length="3151846" type="audio/mpeg"/>
+      <guid isPermaLink="false">6513f926ca34</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
+      <itunes:duration>472</itunes:duration>
+      <itunes:summary>Morning briefing for Friday, December 4. Generated from NotePlan morning brief (/opt/data/noteplan/Work/December/December 4/Morning Brief.txt).</itunes:summary>
+    </item>
   </channel>
 </rss>
