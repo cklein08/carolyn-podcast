@@ -57,6 +57,15 @@
       <itunes:summary>Morning briefing for Wednesday, November 18. Generated from NotePlan morning brief (/opt/data/noteplan/Work/November/November 18/Morning Brief.md).</itunes:summary>
     </item>
     <item>
+      <title>Adobe CX Enterprise Coworker Deep Dive — Fundamentals, Changes, and the Path Forward</title>
+      <description>Deep dive into Adobe's CX Enterprise Coworker platform: AIF manifest architecture, inheritance chains, EA Skill Factory (87 skills), Coworker Delivery Labs, MCP server ecosystem, FY26 earnings validation, competitive landscape (Salesforce ChatGPTforce, agent context layer), and the actionable push-forward plan for the active client portfolio. Recorded December 16, 2026.</description>
+      <enclosure url="https://cklein08.github.io/carolyn-podcast/audio/2026-12-16-episode-61.mp3" length="16428308" type="audio/mpeg"/>
+      <guid isPermaLink="false">f3475cbd0710</guid>
+      <pubDate>Wed, 16 Dec 2026 23:32:21 +0000</pubDate>
+      <itunes:duration>2362</itunes:duration>
+      <itunes:summary>Deep dive into Adobe's CX Enterprise Coworker platform: AIF manifest architecture, inheritance chains, EA Skill Factory (87 skills), Coworker Delivery Labs, MCP server ecosystem, FY26 earnings validation, competitive landscape (Salesforce ChatGPTforce, agent context layer), and the actionable push-forward plan for the active client portfolio. Recorded December 16, 2026.</itunes:summary>
+    </item>
+    <item>
       <title>Morning Brief — Wednesday, December 16</title>
       <description>Morning briefing for Wednesday, December 16. Generated from NotePlan morning brief (/opt/data/noteplan/Work/December/December 16/Morning Brief.txt).</description>
       <enclosure url="https://cklein08.github.io/carolyn-podcast/audio/2026-12-16-episode-60.mp3" length="3183395" type="audio/mpeg"/>

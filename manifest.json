@@ -779,6 +779,19 @@
       "episode_number": 60,
       "date": "2026-12-16",
       "voice": "en-GB-SoniaNeural"
+    },
+    {
+      "title": "Adobe CX Enterprise Coworker Deep Dive \u2014 Fundamentals, Changes, and the Path Forward",
+      "description": "Deep dive into Adobe's CX Enterprise Coworker platform: AIF manifest architecture, inheritance chains, EA Skill Factory (87 skills), Coworker Delivery Labs, MCP server ecosystem, FY26 earnings validation, competitive landscape (Salesforce ChatGPTforce, agent context layer), and the actionable push-forward plan for the active client portfolio. Recorded December 16, 2026.",
+      "audio_file": "/opt/data/.hermes/scripts/podcast/repo/audio/2026-12-16-episode-61.mp3",
+      "audio_url": "https://cklein08.github.io/carolyn-podcast/audio/2026-12-16-episode-61.mp3",
+      "duration": 2362.896,
+      "size": 16428308,
+      "guid": "f3475cbd0710",
+      "pub_date": "Wed, 16 Dec 2026 23:32:21 +0000",
+      "episode_number": 61,
+      "date": "2026-12-16",
+      "voice": "en-GB-SoniaNeural"
     }
   ]
 }
