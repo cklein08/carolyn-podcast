@@ -870,6 +870,19 @@
       "episode_number": 67,
       "date": "2026-12-24",
       "voice": "en-GB-SoniaNeural"
+    },
+    {
+      "title": "Morning Brief \u2014 Friday, December 25",
+      "description": "Morning briefing for Friday, December 25. Generated from NotePlan morning brief (/opt/data/noteplan/Work/December/December 25/Morning Brief.txt).",
+      "audio_file": "/opt/data/.hermes/scripts/podcast/repo/audio/2026-12-25-episode-68.mp3",
+      "audio_url": "https://cklein08.github.io/carolyn-podcast/audio/2026-12-25-episode-68.mp3",
+      "duration": 425.467528,
+      "size": 2841916,
+      "guid": "3f8516bc2434",
+      "pub_date": "Fri, 25 Dec 2026 15:30:31 +0000",
+      "episode_number": 68,
+      "date": "2026-12-25",
+      "voice": "en-GB-SoniaNeural"
     }
   ]
 }
