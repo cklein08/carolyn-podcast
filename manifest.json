@@ -909,6 +909,19 @@
       "episode_number": 70,
       "date": "2026-12-29",
       "voice": "en-GB-SoniaNeural"
+    },
+    {
+      "title": "Morning Brief \u2014 Wednesday, December 30",
+      "description": "Morning briefing for Wednesday, December 30. Generated from NotePlan morning brief (/opt/data/noteplan/Work/December/December 30/Morning Brief.txt).",
+      "audio_file": "/opt/data/.hermes/scripts/podcast/repo/audio/2026-12-30-episode-71.mp3",
+      "audio_url": "https://cklein08.github.io/carolyn-podcast/audio/2026-12-30-episode-71.mp3",
+      "duration": 593.310612,
+      "size": 4037721,
+      "guid": "8c7d2a49dc8e",
+      "pub_date": "Wed, 30 Dec 2026 15:30:27 +0000",
+      "episode_number": 71,
+      "date": "2026-12-30",
+      "voice": "en-GB-SoniaNeural"
     }
   ]
 }
