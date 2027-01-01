@@ -668,5 +668,14 @@
       <itunes:duration>472</itunes:duration>
       <itunes:summary>Morning briefing for Friday, December 4. Generated from NotePlan morning brief (/opt/data/noteplan/Work/December/December 4/Morning Brief.txt).</itunes:summary>
     </item>
+    <item>
+      <title>Morning Brief — Friday, January 1</title>
+      <description>Morning briefing for Friday, January 1. Generated from NotePlan morning brief (/opt/data/noteplan/Work/January/January 1/Morning Brief.txt).</description>
+      <enclosure url="https://cklein08.github.io/carolyn-podcast/audio/2027-01-01-episode-73.mp3" length="2537858" type="audio/mpeg"/>
+      <guid isPermaLink="false">3bc899a4c877</guid>
+      <pubDate>Fri, 01 Jan 2027 15:30:30 +0000</pubDate>
+      <itunes:duration>377</itunes:duration>
+      <itunes:summary>Morning briefing for Friday, January 1. Generated from NotePlan morning brief (/opt/data/noteplan/Work/January/January 1/Morning Brief.txt).</itunes:summary>
+    </item>
   </channel>
 </rss>
